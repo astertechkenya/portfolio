@@ -1,6 +1,6 @@
 # Athanasius Otieno: portfolio (stationery edition)
 
-A single-page portfolio website styled as a letter: memorandum header, postcard hero, project postcards, tool stamps, the sender's note, a tracking route and a contact form. Plain HTML and CSS, and JavaScript.
+A single-page portfolio website styled as a letter: memorandum header, postcard hero, project postcards, tool stamps, the sender's note, a tracking route and a contact form. Hand-written HTML, CSS, and JavaScript with no frameworks or build step.
 
 ## Folder layout
 
