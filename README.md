@@ -1,6 +1,6 @@
 # Athanasius Otieno: portfolio (stationery edition)
 
-A single-page portfolio styled as a letter: memorandum header, postcard hero, project postcards, tool stamps, the sender's note, a tracking route and a contact form. Plain HTML and CSS, no build step and no JavaScript.
+A single-page portfolio website styled as a letter: memorandum header, postcard hero, project postcards, tool stamps, the sender's note, a tracking route and a contact form. Plain HTML and CSS, and JavaScript.
 
 ## Folder layout
 
@@ -35,8 +35,3 @@ Spam: the hidden `company` field is a honeypot; Netlify also filters with Akisme
 - Colours: the red ink is `#7e221a`, golden brown `#a8977f` / `#76644a`, paper `#f4eee2`.
 - New fonts must be added as files in `public/fonts/` with an `@font-face` rule at the top of `css/stationery.css`. Google Fonts links will be blocked by `_headers`.
 
-## Still to do
-
-- [ ] Turn on Netlify Forms and the email notification (above).
-- [ ] Check the vintage divider licence (Pngtree): free use usually needs a credit line.
-- [x] Clean-up: the old Aster files no page used were removed (`delete-unused.ps1`, Dec 2026).
